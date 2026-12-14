@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="176" viewBox="0 0 1000 176" fill="none" role="img" aria-label="Impact: 2,000+ documents / month; 100K+ records processed; 6 AI &amp; ML systems built; 4 LLM fallback layers">
-<title>Impact: 2,000+ documents / month; 100K+ records processed; 6 AI &amp; ML systems built; 4 LLM fallback layers</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="176" viewBox="0 0 1000 176" fill="none" role="img" aria-label="Impact: 15% faster reporting; 100K+ records processed; 6 AI &amp; ML systems built; 4 LLM fallback layers">
+<title>Impact: 15% faster reporting; 100K+ records processed; 6 AI &amp; ML systems built; 4 LLM fallback layers</title>
 <style>
 .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Inter,Arial,sans-serif}
 .mono{font-family:'SF Mono','JetBrains Mono','Fira Code',Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace}
@@ -16,11 +16,11 @@
 <clipPath id="c0"><rect x="1" y="1" width="233" height="174" rx="16"/></clipPath>
 <rect x="1" y="1" width="233" height="174" rx="16" fill="#FFFFFF" stroke="#D0D7DE"/>
 <rect x="0" y="0" width="235" height="3" fill="url(#top)" clip-path="url(#c0)"/>
-<text class="mono" x="24" y="38" font-size="11" letter-spacing="1.5" fill="#59636E">E-INVOICING</text>
-<text x="213" y="42" font-size="22" fill="#fff" text-anchor="end">📄</text>
-<text class="sans" x="22" y="96" font-size="46" font-weight="800" letter-spacing="-1" fill="url(#num)">2,000+</text>
-<text class="sans" x="24" y="126" font-size="14.5" fill="#424A53">documents / month</text>
-<text class="mono" x="24" y="150" font-size="12" fill="#6E7781">multi-tenant · LHDN</text>
+<text class="mono" x="24" y="38" font-size="11" letter-spacing="1.5" fill="#59636E">REPORTING</text>
+<text x="213" y="42" font-size="22" fill="#fff" text-anchor="end">📈</text>
+<text class="sans" x="22" y="96" font-size="46" font-weight="800" letter-spacing="-1" fill="url(#num)">15%</text>
+<text class="sans" x="24" y="126" font-size="14.5" fill="#424A53">faster reporting</text>
+<text class="mono" x="24" y="150" font-size="12" fill="#6E7781">spire technologies</text>
 </g>
 <g class="card" style="animation-delay:0.12s">
 <clipPath id="c1"><rect x="256" y="1" width="233" height="174" rx="16"/></clipPath>
