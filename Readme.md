@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/UPavankumar/UPavankumar/main/images/hero-light.svg"/><img src="images/hero.svg" width="100%" alt="Pavan Kumar — AI Engineer. I build AI agents, real-time voice AI and automation that runs real operations."/></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/UPavankumar/UPavankumar/main/images/hero-light.svg"/><img src="images/hero.svg" width="100%" alt="Pavan Kumar. Building AI systems at Envision Beyond. I build AI agents, real-time voice AI and automation that runs real operations."/></picture>
 </p>
 
 <p align="center">
@@ -30,7 +30,7 @@
 </p>
 <p align="center">
   <a href="https://github.com/UPavankumar/Portfolio_Assistant"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/UPavankumar/UPavankumar/main/images/projects/alfred-light.svg"/><img src="images/projects/alfred.svg" width="49%" alt="Alfred — AI portfolio assistant grounded in a résumé knowledge base"/></picture></a>
-  <a href="https://github.com/UPavankumar/Ecommerce-Churn-ML"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/UPavankumar/UPavankumar/main/images/projects/churn-ml-light.svg"/><img src="images/projects/churn-ml.svg" width="49%" alt="E-commerce Churn ML — XGBoost churn prediction tuned with grid search"/></picture></a>
+  <a href="https://github.com/UPavankumar/sagepilot-order-supervisor"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/UPavankumar/UPavankumar/main/images/projects/order-supervisor-light.svg"/><img src="images/projects/order-supervisor.svg" width="49%" alt="Order Supervisor — late-parcel follow-up agent with human approval, single-owner assignment and replay"/></picture></a>
 </p>
 
 ## 🏗️ Under the hood — Discord Insights
