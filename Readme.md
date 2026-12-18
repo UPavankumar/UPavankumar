@@ -1,115 +1,46 @@
-<p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/UPavankumar/UPavankumar/main/images/hero-light.svg"/><img src="images/hero.svg" width="100%" alt="Pavan Kumar. Building AI systems at Envision Beyond. I build AI agents, real-time voice AI and automation that runs real operations."/></picture>
-</p>
+# Pavan Kumar
 
-<p align="center">
-  <a href="https://pavan-kumar.is-a.dev"><img src="images/buttons/portfolio.svg" height="44" alt="Portfolio"/></a>&nbsp;
-  <a href="https://linkedin.com/in/u-pavankumar"><img src="images/buttons/linkedin.svg" height="44" alt="LinkedIn"/></a>&nbsp;
-  <a href="mailto:pavan.aidev@gmail.com"><img src="images/buttons/email.svg" height="44" alt="Email pavan.aidev@gmail.com"/></a>
-</p>
+I build AI systems that run real operations: an email agent that handles 100+ inbound leads a day, a multi-tenant e-invoicing pipeline filing 2,000+ documents a month, and a real-time voice assistant.
 
-<p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/UPavankumar/UPavankumar/main/images/impact-light.svg"/><img src="images/impact.svg" width="100%" alt="2,000+ financial documents processed per month · 100K+ records through Python–SQL pipelines · 6 AI and ML systems built · 4 LLM fallback layers per answer"/></picture>
-</p>
+Business Analyst at Envision Beyond, Bengaluru. B.E. Computer Science (Data Science), MVJ College of Engineering, 2024.
 
-## ⚡ `whoami --verbose`
+[Portfolio](https://pavan-kumar.is-a.dev/) · [LinkedIn](https://linkedin.com/in/u-pavankumar) · [pavan.aidev@gmail.com](mailto:pavan.aidev@gmail.com)
 
-<p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/UPavankumar/UPavankumar/main/images/about-light.svg"/><img src="images/about.svg" width="100%" alt="class PavanKumar(AIEngineer): AI Engineer @ Envision Beyond. Experience: Envision Beyond — e-Invoicing at 2,000+ docs/month, Graph API + Odoo CRM; Spire Technologies — Data Analyst Consultant, Python–SQL pipelines over 100K+ records. Builds AI agents, voice AI, RAG, enterprise ETL, LLM failover. B.E. CS (Data Science), MVJ College of Engineering, 2020–24. Certified: Google Data Analytics, HackerRank Python, HackerRank Problem Solving."/></picture>
-</p>
+## What I've built
 
-## 🚀 Things I've built
+**Inbound lead agent** · Envision Beyond
+Mail lands in a shared Outlook inbox. The agent reads it through Microsoft Graph, separates real leads from everything else, researches the sender's company, writes the reply as an Outlook draft for a person to send, assigns the lead round-robin within region and seniority, and keeps PostgreSQL and Odoo in sync.
+`Python` `Microsoft Graph` `PostgreSQL` `Odoo` `Groq LLaMA` · 100+ emails a day.
 
-<p align="center">
-  <a href="https://github.com/UPavankumar/discord-insights"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/UPavankumar/UPavankumar/main/images/projects/discord-insights-light.svg"/><img src="images/projects/discord-insights.svg" width="49%" alt="Discord Insights — conversational analytics agent with AST-validated SQL, SSE streaming and 4-tier LLM failover"/></picture></a>
-  <a href="https://pavan-kumar.is-a.dev"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/UPavankumar/UPavankumar/main/images/projects/aria-light.svg"/><img src="images/projects/aria.svg" width="49%" alt="Aria — real-time voice AI assistant over WebRTC with interruption handling"/></picture></a>
-</p>
-<p align="center">
-  <a href="https://pavan-kumar.is-a.dev"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/UPavankumar/UPavankumar/main/images/projects/e-invoice-light.svg"/><img src="images/projects/e-invoice.svg" width="49%" alt="e-Invoice Pipeline — multi-tenant ETL filing Malaysian LHDN e-Invoices, 2,000+ documents a month"/></picture></a>
-  <a href="https://pavan-kumar.is-a.dev"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/UPavankumar/UPavankumar/main/images/projects/sales-agent-light.svg"/><img src="images/projects/sales-agent.svg" width="49%" alt="AI Sales Agent — email ingestion, company research, personalised drafts and CRM sync"/></picture></a>
-</p>
-<p align="center">
-  <a href="https://github.com/UPavankumar/Portfolio_Assistant"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/UPavankumar/UPavankumar/main/images/projects/alfred-light.svg"/><img src="images/projects/alfred.svg" width="49%" alt="Alfred — AI portfolio assistant grounded in a résumé knowledge base"/></picture></a>
-  <a href="https://github.com/UPavankumar/sagepilot-order-supervisor"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/UPavankumar/UPavankumar/main/images/projects/order-supervisor-light.svg"/><img src="images/projects/order-supervisor.svg" width="49%" alt="Order Supervisor — late-parcel follow-up agent with human approval, single-owner assignment and replay"/></picture></a>
-</p>
+**Multi-tenant e-invoicing** · Envision Beyond
+Invoices, credit notes and debit notes arrive as PDFs and spreadsheets. The pipeline extracts the fields, reconciles line items, tax and totals, validates against the Malaysian LHDN e-Invoice schema and files with MyInvois. Tenants are isolated down to credentials and configuration, and every step is idempotent so a replayed email never files twice.
+`Python` `OAuth 2.0` `Microsoft Graph` `PostgreSQL` · 2,000+ documents a month.
 
-## 🏗️ Under the hood — Discord Insights
+**Aria, real-time voice assistant**
+Pipecat and WebRTC carry the audio; Whisper transcribes, LLaMA answers from a knowledge base, ElevenLabs speaks. Each stage streams into the next so the caller hears the first words early, an interruption stops the reply mid-sentence, and a stalled provider falls back instead of freezing the call.
+`Python` `Pipecat` `WebRTC` `Groq Whisper` `LLaMA 3.1`
 
-An LLM that writes SQL is only useful if it can't hurt the database. Every answer goes through a failover chain of models and a validation layer before anything touches Postgres:
+**Content and SEO engine** · Envision Beyond
+Topic and keyword research, a brief built on search intent, prompt-engineered drafts, a deterministic quality gate, then publishing and tracking. It ran on an enterprise site I built that scores 100 for performance. Qualified inbound leads inside 30 days, and first-page Google rankings for commercial keywords in two months.
 
-```mermaid
-flowchart LR
-    Q(["💬 Plain-English question"]) --> O["⚡ FastAPI agent<br/>orchestrator"]
-    O <--> LLM
-    subgraph LLM ["🧠 LLM failover chain"]
-        direction TB
-        G["Groq · Llama 3.3 70B"] -->|429 / error| GM["Gemini 2.5 Flash"]
-        GM -->|429 / error| OA["GPT-4o-mini"]
-        OA -->|429 / error| OFF["Offline rule engine"]
-    end
-    O --> P["🔌 Auto-discovered plugins<br/>query · chart · summary"]
-    P --> V[["🛡️ sqlglot AST guard<br/>SELECT-only · table whitelist"]]
-    V -->|safe| DB[("🐘 PostgreSQL<br/>read-only · 500 rows · 5s")]
-    V -.->|rejected| X["⛔ blocked"]
-    DB --> UI["📡 SSE stream<br/>React + Chart.js"]
+**Earlier** · Spire Technologies, data analyst internship
+Python and SQL pipelines over 100K+ records, and Power BI recruitment reporting that cut turnaround by 15%.
 
-    classDef ai fill:#2e1065,stroke:#a78bfa,color:#ede9fe
-    classDef guard fill:#052e16,stroke:#3fb950,color:#dcfce7
-    classDef io fill:#0c1d33,stroke:#58a6ff,color:#e0f2fe
-    classDef bad fill:#3b0a0a,stroke:#f85149,color:#fee2e2
-    class G,GM,OA,OFF,O ai
-    class V,DB guard
-    class Q,P,UI io
-    class X bad
-    style LLM fill:#0d1117,stroke:#7c3aed,color:#c4b5fd
-```
+## Repositories
 
-<details>
-<summary><b>🎙️ How Aria's voice loop fits together</b></summary>
-<br/>
+| Repo | What it is |
+|---|---|
+| [discord-insights](https://github.com/UPavankumar/discord-insights) | Ask a Discord analytics dataset in plain English. The model writes SQL, a sqlglot guard allows only single SELECTs on six whitelisted tables, and four model tiers fall back to a deterministic engine. FastAPI, PostgreSQL, React. |
+| [hedera-enterprise-agent](https://github.com/UPavankumar/hedera-enterprise-agent) | Accounts-payable agent on Hedera testnet: extract an invoice, write an immutable audit record to HCS, transfer HBAR, notify through a custom Hedera Agent Kit plugin. |
+| [oauth-path](https://github.com/UPavankumar/oauth-path) | Setup and approval guides for 78 provider OAuth apps, plus live generation that writes a guide from fetched documentation only. |
+| [Portfolio_Assistant](https://github.com/UPavankumar/Portfolio_Assistant) | Streamlit assistant that answers questions about my work from a single Markdown knowledge base. It runs on my portfolio site as Alfred. |
+| [sagepilot-order-supervisor](https://github.com/UPavankumar/sagepilot-order-supervisor) | Late-parcel follow-up agent: courier webhook in, one drafted customer message out for human approval, exactly one owner, timers and escalation, full trace. 14 tests, standard library only. |
+| [sweety](https://github.com/UPavankumar/sweety) | Blood glucose tracker: Node and Express, PostgreSQL, React, JWT auth, with a Jest suite over auth, validation, CRUD and reports. |
 
-```mermaid
-flowchart LR
-    U(["🗣️ User speaks"]) -->|WebRTC audio| PC["Pipecat pipeline"]
-    PC --> STT["Whisper STT<br/>domain-tuned recognition"]
-    STT --> LLM["Groq LLaMA"]
-    LLM --> OUT["🔊 Spoken reply"]
-    OUT -->|WebRTC audio| U
-    U -. "talks over the bot" .-> INT["✋ Interruption handling<br/>stop · listen · respond"]
-    INT -.-> PC
+## Open source
 
-    classDef ai fill:#2e1065,stroke:#a78bfa,color:#ede9fe
-    classDef io fill:#0c1d33,stroke:#58a6ff,color:#e0f2fe
-    class PC,STT,LLM ai
-    class U,OUT,INT io
-```
+Open pull requests in [txtai](https://github.com/neuml/txtai/pull/1937) (TF-IDF term-index stats on delete), [crewAI](https://github.com/crewAIInc/crewAI) (XML file encoding, negative `max_rpm`), llama_index and dspy.
 
-</details>
+## Stack
 
-## 🧰 Stack
-
-<p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/UPavankumar/UPavankumar/main/images/stack-light.svg"/><img src="images/stack.svg" width="100%" alt="Tech stack — AI & LLMs: Groq LLaMA, Whisper, Pipecat, Gemini, GPT-4o-mini, RAG, AI agents, prompt engineering. Backend & APIs: Python, FastAPI, Pydantic, REST, OAuth 2.0, SSE, WebRTC, React, Streamlit. Data & ML: PostgreSQL, SQL, MongoDB, sqlglot, XGBoost, scikit-learn, Power BI, Chart.js. Infra & integrations: Docker, AWS, Git, GitHub Actions, Microsoft Graph API, Odoo CRM, Firebase."/></picture>
-</p>
-
-## 📈 Activity
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/UPavankumar/UPavankumar/output/github-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/UPavankumar/UPavankumar/output/github-snake.svg"/>
-    <img alt="Contribution graph being eaten by a snake" src="https://raw.githubusercontent.com/UPavankumar/UPavankumar/output/github-snake-dark.svg"/>
-  </picture>
-</p>
-
-<p align="center">
-  <a href="https://git.io/streak-stats"><picture><source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=UPavankumar&mode=weekly&hide_border=true&border_radius=16&background=FFFFFF&stroke=D0D7DE&ring=7C3AED&fire=7C3AED&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=7C3AED&sideLabels=59636E&dates=6E7781&card_width=900"/><img src="https://streak-stats.demolab.com?user=UPavankumar&mode=weekly&hide_border=true&border_radius=16&background=0D1117&stroke=30363D&ring=7C3AED&fire=A78BFA&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=A78BFA&sideLabels=8B949E&dates=6E7681&card_width=900" alt="GitHub streak"/></picture></a>
-</p>
-
----
-
-<p align="center">
-  <i>Building autonomous enterprise AI layers that run operations, eliminate manual queues, and scale under strict governance.</i>
-  <br/><br/>
-  <img src="https://komarev.com/ghpvc/?username=UPavankumar&style=flat-square&color=7C3AED&label=profile+views" alt="Profile views"/>
-</p>
+Python, SQL, FastAPI, PostgreSQL, React · LLM agents, RAG, prompt engineering, voice AI (Pipecat, Whisper) · Microsoft Graph, OAuth 2.0, Odoo, REST, SSE · Docker, AWS (EC2, S3), Power BI, Git
