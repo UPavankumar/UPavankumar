@@ -8,22 +8,27 @@ Business Analyst at Envision Beyond, Bengaluru. B.E. Computer Science (Data Scie
 
 ## What I've built
 
-**Inbound lead agent** · Envision Beyond
+### Inbound lead agent · Envision Beyond
+
 Mail lands in a shared Outlook inbox. The agent reads it through Microsoft Graph, separates real leads from everything else, researches the sender's company, writes the reply as an Outlook draft for a person to send, assigns the lead round-robin within region and seniority, and keeps PostgreSQL and Odoo in sync.
 `Python` `Microsoft Graph` `PostgreSQL` `Odoo` `Groq LLaMA` · 100+ emails a day.
 
-**Multi-tenant e-invoicing** · Envision Beyond
+### Multi-tenant e-invoicing · Envision Beyond
+
 Invoices, credit notes and debit notes arrive as PDFs and spreadsheets. The pipeline extracts the fields, reconciles line items, tax and totals, validates against the Malaysian LHDN e-Invoice schema and files with MyInvois. Tenants are isolated down to credentials and configuration, and every step is idempotent so a replayed email never files twice.
 `Python` `OAuth 2.0` `Microsoft Graph` `PostgreSQL` · 2,000+ documents a month.
 
-**Aria, real-time voice assistant**
+### Aria, real-time voice assistant
+
 Pipecat and WebRTC carry the audio; Whisper transcribes, LLaMA answers from a knowledge base, ElevenLabs speaks. Each stage streams into the next so the caller hears the first words early, an interruption stops the reply mid-sentence, and a stalled provider falls back instead of freezing the call.
 `Python` `Pipecat` `WebRTC` `Groq Whisper` `LLaMA 3.1`
 
-**Content and SEO engine** · Envision Beyond
+### Content and SEO engine · Envision Beyond
+
 Topic and keyword research, a brief built on search intent, prompt-engineered drafts, a deterministic quality gate, then publishing and tracking. It ran on an enterprise site I built that scores 100 for performance. Qualified inbound leads inside 30 days, and first-page Google rankings for commercial keywords in two months.
 
-**Earlier** · Spire Technologies, data analyst internship
+### Earlier · Spire Technologies, data analyst internship
+
 Python and SQL pipelines over 100K+ records, and Power BI recruitment reporting that cut turnaround by 15%.
 
 ## Repositories
