@@ -15,7 +15,7 @@
 ## ⚡ `whoami --verbose`
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/UPavankumar/UPavankumar/main/images/about-light.svg"/><img src="images/about.svg" width="100%" alt="class PavanKumar(AIEngineer): AI Engineer @ Envision Beyond. Experience: Envision Beyond — e-Invoicing at 2,000+ docs/month, Graph API + Odoo CRM; Spire Technologies — Data Analyst Consultant, Python–SQL pipelines over 100K+ records. Builds AI agents, voice AI, RAG, enterprise ETL, LLM failover. B.E. CS (Data Science), MVJ College of Engineering, 2020–24. Certified: Google Data Analytics, HackerRank Python, HackerRank Problem Solving."/></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/UPavankumar/UPavankumar/main/images/about-light.svg"/><img src="images/about.svg" width="100%" alt="class PavanKumar(AIEngineer): AI Engineer @ Envision Beyond. Experience: Envision Beyond — e-Invoicing at 2,000+ docs/month, Graph API + Odoo CRM; Spire Technologies — Data Analyst Consultant, Python–SQL pipelines over 100K+ records. Builds AI agents, voice AI, RAG, enterprise ETL, LLM failover. B.E. CS (Data Science), MVJ College of Engineering, 2020–24. Certified: Google Project Management, Google Data Analytics, SUNY Smart Contracts, HackerRank Python, Claude Certified Developer (Foundations)."/></picture>
 </p>
 
 ## 🚀 Things I've built
