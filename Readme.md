@@ -18,20 +18,19 @@
   <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/UPavankumar/UPavankumar/main/images/about-light.svg"/><img src="images/about.svg" width="100%" alt="class PavanKumar(AIEngineer): AI Engineer @ Envision Beyond. Experience: Envision Beyond — e-Invoicing at 2,000+ docs/month, Graph API + Odoo CRM; Spire Technologies — Data Analyst Consultant, Python–SQL pipelines over 100K+ records. Builds AI agents, voice AI, RAG, enterprise ETL, LLM failover. B.E. CS (Data Science), MVJ College of Engineering, 2020–24. Certified: Google Project Management, Google Data Analytics, SUNY Smart Contracts, HackerRank Python, Claude Certified Developer (Foundations)."/></picture>
 </p>
 
-## 🚀 Things I've built
+## 🚀 What I build
 
-<p align="center">
-  <a href="https://github.com/UPavankumar/discord-insights"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/UPavankumar/UPavankumar/main/images/projects/discord-insights-light.svg"/><img src="images/projects/discord-insights.svg" width="49%" alt="Discord Insights — conversational analytics agent with AST-validated SQL, SSE streaming and 4-tier LLM failover"/></picture></a>
-  <a href="https://pavan-kumar.is-a.dev"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/UPavankumar/UPavankumar/main/images/projects/aria-light.svg"/><img src="images/projects/aria.svg" width="49%" alt="Aria — real-time voice AI assistant over WebRTC with interruption handling"/></picture></a>
-</p>
-<p align="center">
-  <a href="https://pavan-kumar.is-a.dev"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/UPavankumar/UPavankumar/main/images/projects/e-invoice-light.svg"/><img src="images/projects/e-invoice.svg" width="49%" alt="e-Invoice Pipeline — multi-tenant ETL filing Malaysian LHDN e-Invoices, 2,000+ documents a month"/></picture></a>
-  <a href="https://pavan-kumar.is-a.dev"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/UPavankumar/UPavankumar/main/images/projects/sales-agent-light.svg"/><img src="images/projects/sales-agent.svg" width="49%" alt="AI Sales Agent — email ingestion, company research, personalised drafts and CRM sync"/></picture></a>
-</p>
-<p align="center">
-  <a href="https://github.com/UPavankumar/Portfolio_Assistant"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/UPavankumar/UPavankumar/main/images/projects/alfred-light.svg"/><img src="images/projects/alfred.svg" width="49%" alt="Alfred — AI portfolio assistant grounded in a résumé knowledge base"/></picture></a>
-  <a href="https://github.com/UPavankumar/sagepilot-order-supervisor"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/UPavankumar/UPavankumar/main/images/projects/order-supervisor-light.svg"/><img src="images/projects/order-supervisor.svg" width="49%" alt="Order Supervisor — late-parcel follow-up agent with human approval, single-owner assignment and replay"/></picture></a>
-</p>
+Agents that do real work: an LLM that writes SQL has to be unable to break the database, and an agent that orders food has to respect an allergy before it respects a request. Everything below is public code with a screenshot or a live link.
+
+**[Twiggy Genie](https://github.com/UPavankumar/twiggy-genie)** · [live](https://twiggy-genie-zeta.vercel.app): food ordering agent over 120 restaurants, with the same eight tools exposed to Claude, ChatGPT and Gemini over MCP. Diet, allergens and budget are enforced in code on every tool call; 40 evals, 0 constraint violations, 51 of 52 adversarial checks hold.
+
+**[Discord Insights](https://github.com/UPavankumar/discord-insights)**: conversational analytics over Postgres. Plain English in, and the agent writes a single whitelisted `SELECT` through a sqlglot AST guard, then renders the chart. Four-provider failover ending in an offline engine, so it answers with no API key.
+
+**[Alfred](https://github.com/UPavankumar/Portfolio_Assistant)** · [live](https://portfolio-bot.streamlit.app): a chat assistant grounded in one Markdown knowledge base that answers questions about my work, with hard caps on length and spend and a model fallback chain.
+
+**Also public:** [Order Supervisor](https://github.com/UPavankumar/sagepilot-order-supervisor) (late-parcel agent with human approval, single-owner assignment and a 14-test guardrail suite) · [OAuth Path](https://github.com/UPavankumar/oauth-path) (78 setup guides for provider OAuth apps) · [Hedera AP agent](https://github.com/UPavankumar/hedera-enterprise-agent) (invoice extraction, HCS audit trail, HBAR transfer on testnet).
+
+**At work (private code):** Aria, a real-time voice AI assistant over WebRTC with interruption handling; a multi-tenant e-Invoice pipeline filing 2,000+ Malaysian LHDN documents a month; an AI sales agent that ingests email, researches the company, drafts the reply and syncs the CRM. Written up at [pavan-kumar.is-a.dev](https://pavan-kumar.is-a.dev).
 
 ## 🏗️ Under the hood — Discord Insights
 
@@ -105,6 +104,16 @@ flowchart LR
 <p align="center">
   <a href="https://git.io/streak-stats"><picture><source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=UPavankumar&mode=weekly&hide_border=true&border_radius=16&background=FFFFFF&stroke=D0D7DE&ring=7C3AED&fire=7C3AED&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=7C3AED&sideLabels=59636E&dates=6E7781&card_width=900"/><img src="https://streak-stats.demolab.com?user=UPavankumar&mode=weekly&hide_border=true&border_radius=16&background=0D1117&stroke=30363D&ring=7C3AED&fire=A78BFA&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=A78BFA&sideLabels=8B949E&dates=6E7681&card_width=900" alt="GitHub streak"/></picture></a>
 </p>
+
+## 📜 Credentials
+
+- **Claude Certified Developer – Foundations** (Dec 2026)
+- Google Project Management (2023)
+- Google Data Analytics
+- SUNY Smart Contracts (2022)
+- HackerRank Python
+
+B.E. Computer Science (Data Science), MVJ College of Engineering, 2020-2024.
 
 ---
 
