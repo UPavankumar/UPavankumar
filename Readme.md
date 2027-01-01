@@ -22,7 +22,7 @@
 
 Agents that do real work: an LLM that writes SQL has to be unable to break the database, and an agent that orders food has to respect an allergy before it respects a request. Everything below is public code with a screenshot or a live link.
 
-**[Twiggy Genie](https://github.com/UPavankumar/twiggy-genie)** · [live](https://twiggy-genie-zeta.vercel.app): food ordering agent over 120 restaurants, with the same eight tools exposed to Claude, ChatGPT and Gemini over MCP. Diet, allergens and budget are enforced in code on every tool call; 40 evals, 0 constraint violations, 51 of 52 adversarial checks hold.
+**[Twiggy Genie](https://github.com/UPavankumar/twiggy-genie)** · [live](https://twiggy-genie-zeta.vercel.app): food ordering agent over 120 restaurants, with the same eight tools exposed to Claude, ChatGPT and Gemini over MCP. Diet, allergens and budget are enforced in code on every tool call. Evals: 28 of 28 tuning, 12 of 12 holdout, and 37 of 40 in the model-only run with zero constraint violations, the three misses being dishes the catalogue does not have in that city; the adversarial pass holds 51 of 52 checks.
 
 **[Discord Insights](https://github.com/UPavankumar/discord-insights)**: conversational analytics over Postgres. Plain English in, and the agent writes a single whitelisted `SELECT` through a sqlglot AST guard, then renders the chart. Four-provider failover ending in an offline engine, so it answers with no API key.
 
